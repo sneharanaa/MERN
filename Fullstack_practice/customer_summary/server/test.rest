@@ -1,0 +1,11 @@
+POST http://localhost:5000/api/insert HTTP/1.1
+content-type: application/json
+
+{
+    "name" : "vimal" , 
+    "city" : "delhi" ,
+    "connectionType" : "commercial" ,
+    "units" : 25,
+    "previousUnit" : 20,
+    "fixedCharge" : 10000
+}

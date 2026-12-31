@@ -1,0 +1,8 @@
+POST https://localhost:5000/api/book HTTP/1.1
+content-type: application/json
+
+{
+    "name": "c++",
+    "author": "me",
+    "price" : "5000"
+}
